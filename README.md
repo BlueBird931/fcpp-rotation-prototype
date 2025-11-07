@@ -20,11 +20,8 @@ The implementation is based on the fundamental concepts presented in the [course
 
 The project is written in C++ and uses CMake for building.
 
+To compile, while in the src folder:
 ```bash
-# Clone the repository
-git clone [https://github.com/your-username/fcpp-rotation-prototype.git](https://github.com/your-username/fcpp-rotation-prototype.git)
-cd fcpp-rotation-prototype
-
 # Create the build directory
 mkdir build
 cd build
