@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\loref\Documents\Unito\Tesi Triennale\fcpp-rotation-prototype\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\loref\Documents\Unito\Tesi Triennale\fcpp-rotation-prototype\src\lib\data\matrix.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\loref\Documents\Unito\Tesi Triennale\fcpp-rotation-prototype\src\lib\data\triple.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\loref\Documents\Unito\Tesi Triennale\fcpp-rotation-prototype\src\lib\body.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\loref\Documents\Unito\Tesi Triennale\fcpp-rotation-prototype\src\lib\common\quaternion.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\loref\Documents\Unito\Tesi Triennale\fcpp-rotation-prototype\src\lib\settings.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\loref\Documents\Unito\Tesi Triennale\fcpp-rotation-prototype\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{FA193695-9ACF-3096-87AC-705E80BC14B5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

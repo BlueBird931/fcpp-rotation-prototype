@@ -1,0 +1,3 @@
+C:/Users/loref/Documents/Unito/Tesi Triennale/fcpp-rotation-prototype/src/build/CMakeFiles/rotation_test.dir
+C:/Users/loref/Documents/Unito/Tesi Triennale/fcpp-rotation-prototype/src/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/loref/Documents/Unito/Tesi Triennale/fcpp-rotation-prototype/src/build/CMakeFiles/ZERO_CHECK.dir
